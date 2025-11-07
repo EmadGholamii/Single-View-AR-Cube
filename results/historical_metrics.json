@@ -1,0 +1,147 @@
+{
+  "provenance": "Exact values printed by original main.ipynb; not recomputed. Source values rounded. No original annotation JSON, H/R/t NPZ, or image overlay files were supplied separately.",
+  "image_size": {
+    "width": 1200,
+    "height": 900
+  },
+  "vanishing_point_u_homogeneous": [
+    1632.79,
+    468.855,
+    1.0
+  ],
+  "vanishing_point_v_homogeneous": [
+    -619.736,
+    397.272,
+    1.0
+  ],
+  "principal_point": [
+    600.0,
+    450.0
+  ],
+  "focal_length_px": 1122.82,
+  "K_from_report": [
+    [
+      1122.82,
+      0.0,
+      600.0
+    ],
+    [
+      0.0,
+      1122.82,
+      450.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "reported_mean_homography_corner_error_px": 0.0,
+  "pose_reprojection_error_px": null,
+  "cube_margin": 0.15,
+  "cube_side": 0.3,
+  "light_ray_direction_camera": [
+    0.0,
+    1.0,
+    -0.5
+  ],
+  "ambient": 0.2,
+  "faces": [
+    {
+      "original_face_number": 1,
+      "vertices": [
+        1,
+        2,
+        6,
+        5
+      ],
+      "normal_camera": [
+        0.7048,
+        -0.0227,
+        0.7091
+      ],
+      "brightness": 0.3375
+    },
+    {
+      "original_face_number": 2,
+      "vertices": [
+        0,
+        1,
+        5,
+        4
+      ],
+      "normal_camera": [
+        -0.7094,
+        -0.0298,
+        0.7042
+      ],
+      "brightness": 0.3416
+    },
+    {
+      "original_face_number": 3,
+      "vertices": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "normal_camera": [
+        -0.0051,
+        0.9993,
+        0.0372
+      ],
+      "brightness": 0.2
+    },
+    {
+      "original_face_number": 4,
+      "vertices": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "normal_camera": [
+        0.0051,
+        -0.9993,
+        -0.0372
+      ],
+      "brightness": 0.8772
+    },
+    {
+      "original_face_number": 5,
+      "vertices": [
+        2,
+        3,
+        7,
+        6
+      ],
+      "normal_camera": [
+        0.7094,
+        0.0298,
+        -0.7042
+      ],
+      "brightness": 0.2
+    },
+    {
+      "original_face_number": 6,
+      "vertices": [
+        3,
+        0,
+        4,
+        7
+      ],
+      "normal_camera": [
+        -0.7048,
+        0.0227,
+        -0.7091
+      ],
+      "brightness": 0.2
+    }
+  ],
+  "source_cells": {
+    "calibration": 5,
+    "homography": 6,
+    "face_statistics": 8
+  },
+  "original_figure_count": 5
+}
